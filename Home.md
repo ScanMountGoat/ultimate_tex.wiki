@@ -7,4 +7,27 @@ Welcome to the ultimate_tex wiki! This wiki covers how to use the Ultimate Tex a
 - **PNG** - A common format for storing 2D RGBA images. PNG compression is lossless, so reading and saving the image multiple times will not degrade the quality. Some tools will expect textures to be in the PNG format. Image editing applications will often interpret the PNG alpha channel as transparency, which may not always be desirable.
 - **TIFF** - Another commonly supported format for storing 2D RGBA images with optional lossless compression. TIFF files may cause fewer unexpected issues with alpha channels in image editing programs, but this will depend on the program. 
  
-## Image Format Comparison
+## Image Formats
+
+| Format | Description | Compressed |
+| --- | --- | --- |
+| R8Unorm | description | :x: |
+| R8G8B8A8Unorm | description | :x: |
+| R8G8B8A8Srgb | description | :x: |
+| R32G32B32A32Float | description | :x: |
+| B8G8R8A8Unorm | description | :x: |
+| B8G8R8A8Srgb | description | :x: |
+| BC1Unorm | description | :heavy_check_mark: |
+| BC1Srgb | description | :heavy_check_mark: |
+| BC2Unorm | description | :heavy_check_mark: |
+| BC2Srgb | description | :heavy_check_mark: |
+| BC3Unorm | description | :heavy_check_mark: |
+| BC3Srgb | description | :heavy_check_mark: |
+| BC4Unorm | description | :heavy_check_mark: |
+| BC4Snorm | description | :heavy_check_mark: |
+| BC5Unorm | description | :heavy_check_mark: |
+| BC5Snorm | description | :heavy_check_mark: |
+| BC6Ufloat | description | :heavy_check_mark: |
+| BC6Sfloat | description | :heavy_check_mark: |
+| BC7Unorm | description | :heavy_check_mark: |
+| BC7Srgb | description | :heavy_check_mark: |
