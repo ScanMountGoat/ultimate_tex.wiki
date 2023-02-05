@@ -32,3 +32,13 @@ Most textures should use BC7Unorm or BC7Srgb since these provide the highest qua
 | BC6Sfloat | RBG signed floating point (HDR) | :heavy_check_mark: |
 | BC7Unorm | RGBA linear color + alpha | :heavy_check_mark: |
 | BC7Srgb | RGBA color + alpha | :heavy_check_mark: |
+
+## Mipmaps
+- **Disabled** - No mipmaps are generated. The texture will only have the full resolution base mip level. Recommended for UI textures.
+- **FromSurface** - Preserve the number of mipmaps from the original surface. This is mostly helpful for preserving existing data from formats like DDS, nutexb, or bntx. Specular cube maps rely on custom filtering for mipmaps and should use FromSurface instead of GeneratedAutomatic.
+- **GeneratedAutomatic** - Generate mipmaps from the base mip level. This is equivalent to the "automatic" setting in DDS creation programs and works by repeatedly halving the width and height until the dimensions are 1x1. Mipmaps reduce aliasing artifacts for texture filtering and only add up to 33% extra space, so this setting is recommended for most textures.
+
+## Quality
+- **Fast** - The lowest quality but the fastest encoding times. When using more advanced compression types like BC6 or BC7, the compression artifacts are very subtle even with the quality set to Fast.
+- **Normal** - Slightly higher quality but noticeably slower encoding times. This may slightly improve texture compression artifacts in some cases.
+- **Slow** - Higher quality than normal at the cost of very slow encode times. The Slow setting may reduce artifacting compared to Fast or Normal. This should only be enabled on a case by case basis due to the performance impact. If avoiding compression artifacts is crucial such as for text or 2D sprites, consider using an uncompressed format with a smaller resolution to avoid large file sizes.
