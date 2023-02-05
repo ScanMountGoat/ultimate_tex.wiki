@@ -39,6 +39,8 @@ Most textures should use BC7Unorm or BC7Srgb since these provide the highest qua
 - **GeneratedAutomatic** - Generate mipmaps from the base mip level. This is equivalent to the "automatic" setting in DDS creation programs and works by repeatedly halving the width and height until the dimensions are 1x1. Mipmaps reduce aliasing artifacts for texture filtering and only add up to 33% extra space, so this setting is recommended for most textures.
 
 ## Quality
+All supported image formats use a fixed compression ratio, so changing the quality will have no impact on the output file size. The quality setting is intended to provide a balance between export times and encoding quality.
+
 - **Fast** - The lowest quality but the fastest encoding times. When using more advanced compression types like BC6 or BC7, the compression artifacts are very subtle even with the quality set to Fast.
 - **Normal** - Slightly higher quality but noticeably slower encoding times. This may slightly improve texture compression artifacts in some cases.
 - **Slow** - Higher quality than normal at the cost of very slow encode times. The Slow setting may reduce artifacting compared to Fast or Normal. This should only be enabled on a case by case basis due to the performance impact. If avoiding compression artifacts is crucial such as for text or 2D sprites, consider using an uncompressed format with a smaller resolution to avoid large file sizes.
