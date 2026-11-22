@@ -1,5 +1,8 @@
 Welcome to the ultimate_tex wiki! This wiki covers how to use the Ultimate Tex application and ultimate_tex_cli program as well as more advanced information for how to get the best quality and performance from texture conversions.
 
+## Image Thumbnails
+Hover over an image in ultimate_tex to see a larger preview window. The preview window also shows additional information like the resolution and image format.
+
 ## File Types
 - **Nutexb** - Smash Ultimate texture files used for models. These textures can be 2D, 3D, or cube maps with support for mipmapping. The image data can be compressed or uncompressed. Image data is swizzled for better performance, so the image data must be converted to a usable layout before using it.
 - **Bntx** - Smash Ultimate texture files used for UI textures. These textures have similar capabilities to nutexb files and are also swizzled.
